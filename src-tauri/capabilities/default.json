@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "M0 最小权限：仅核心能力。插件权限随里程碑按需增加（M1+ 网络/剪贴板/通知等）。",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}
