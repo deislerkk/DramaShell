@@ -11,9 +11,9 @@
 
 ## 迭代与版本标记（强制）
 
-- 每次迭代带版本标记；纯 UI 迭代用 `-UI<n>` 后缀区分（如 `0.2.1-UI1`）。
-- 版本号五个位置同步：`package.json`、`src-tauri/tauri.conf.json`、`src-tauri/Cargo.toml`、
-  `src-tauri/Cargo.lock`、`src-tauri/tauri.tv.conf.json`（TV 独立版本线，M5 启用）。
+- 版本号按标准语义化版本（semver）从 0.1.0 起算：功能迭代升次版本，修复与纯 UI 调整升补丁版本。
+- 每次迭代带版本标记；版本号五个位置同步：`package.json`、`src-tauri/tauri.conf.json`、
+  `src-tauri/Cargo.toml`、`src-tauri/Cargo.lock`、`src-tauri/tauri.tv.conf.json`（TV 独立版本线，M5 启用）。
 - 版本标记、里程碑进度写入 [ROADMAP.md](ROADMAP.md)；发布说明模板见
   [docs/release-notes/TEMPLATE.md](docs/release-notes/TEMPLATE.md)。
 
