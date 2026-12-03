@@ -20,10 +20,6 @@ export default defineConfig({
     target: "es2022",
     minify: "esbuild",
     sourcemap: false,
-    rollupOptions: {
-      output: {
-        manualChunks: { hls: ["hls.js"] },
-      },
-    },
+    // M2 播放器引入 hls.js 后恢复分包：rollupOptions.output.manualChunks = { hls: ["hls.js"] }
   },
 });
